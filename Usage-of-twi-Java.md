@@ -57,5 +57,5 @@ twitter.getUserProfile("screen_name");
 ## Twitter time line Json decode(this is optional mini function)
 ```java
 String json = twitter.getHomeTimeLine(50);
-JsonDecoder.timeLineDecode(json);
+JsonDecoder.decodeTimeLine(json);
 ```
